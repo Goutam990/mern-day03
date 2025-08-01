@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table1</title>
+
+   <style>
+        table,th,td{
+            border: 2px solid black;
+            /* border: collapse: collapse; */
+        }
+    </style>
+</head>
+<body>
+        <h2>Table</h2>
+        <h4>Rowspan and Colspan</h4>
+
+    <table>
+
+        <tr>
+            <th><b>Your Full Name </b></th>
+            <th><b>Cource Codes</b></th>
+            <th><b></b></th>
+            <th><b>Status</b></th>
+        </tr>
+
+        <tr>
+
+            <th colspan="2"> My First Name is </th>
+            <th>IT 242</th>
+            <th rowspan="2" colspan="2">Completed</th>
+        </tr>
+
+        <tr>
+
+            <th colspan="2">Muhammad</th>
+            <th>IT 445</th>
+            <!-- <th>Completed</th> -->
+        </tr>
+
+        <tr>
+
+            <th rowspan="2">My Second Name is</th>
+            <th>My Family Name is</th>
+            <th>IT 241</th>
+            <th colspan="2">In Progess</th>
+        </tr>
+
+        <tr>
+            <th>Ali</th>
+            <th>AI Shehri</th>
+            <th>IT 230</th>
+            <!-- <th>In Progess</th> -->
+        </tr>
+
+
+        <tr>
+            <th colspan="4">The End</th>
+        </tr>
+    </table>
+    
+
+</body>
+</html>

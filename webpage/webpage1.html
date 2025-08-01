@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Page 1</title>
+
+   <style>
+        table,th,td{
+            border: 2px solid black;
+            border: collapse: collapse;
+        }
+    </style>
+  </head>
+  <body>
+    <h1>Welcome to the Advanced HTML Demo</h1>
+    <a href="">Home</a>
+    <a href="">About</a>
+    <a href="">Contact</a>
+
+    <h2>Semantic Structure</h2>
+    <h3>Article Section</h3>
+
+    <p>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsa sapiente
+      mollitia ullam dolore ducimus, ad voluptates laborum ipsum explicabo!
+      Praesentium reprehenderit exercitationem cupiditate natus laudantium
+      consectetur deserunt minima, possimus omnis.
+    </p>
+
+    <h4>Aside(Related)</h4>
+    <p>Useful tip : Save your web regularly!</p>
+
+    <h2>Multimedia Elements</h2>
+    <video width="320" height="240" controls>
+      <source src="./movie.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <br><br>
+    <audio src="./audio1.mp3" controls></audio>
+
+    <h2>Forms & Input Types</h2>
+    
+    <label for="N_id">Name:</label>
+    <input type="text" maxlength="10" minlength="5" />
+
+    <br><br
+    <label for="E_id">Email </label>
+    <input type="email" required>
+    <br><br>
+    <label for="B_id">Birthday:</label>
+    <input type="date" min="09/04/1992" max="09/07/2025" >
+
+    <br><br>
+
+    <label for="L_id">Range:</label>
+    <input type="range" >
+
+    <br><br>
+
+    <label for="Submit">Color</label>
+    <input type="color" >
+    <br><br>
+    <button>Submit</button>
+    <br><br>
+    <h2>Tables,Lists,and More</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Role</th>
+        </tr>
+        <tr>
+            <th>John</th>
+            <th>Developer</th>
+        </tr>
+        <tr>
+            <th>Alice</th>
+            <th>Designer</th>
+        </tr>
+    </table>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <ol type="A">
+        <li>Alpha</li>
+        <li>Beta</li>
+    </ol>
+
+    <dl>
+        <dt>HTML</dt>
+        <dd>Markup Language</dd>
+        <dt>JS</dt>
+        <DD>Scripting Language</DD>
+    </dl>
+
+    <h2>Embedding Content</h2>
+
+    <iframe src="./image_scrolling.webp" height="300" width="400"  marginwidth="50" scrolling="yes"> 
+        
+    </iframe>
+
+    <h2>Interactive & Miscellaneous Tags</h2>
+
+    <ul>
+       <li> <h4>Click to expand</h4>  </li>
+    </ul>
+    
+    <p><b>Battery:</b>
+        <input type="range" >
+    </p>
+
+    <p><b> Progress: </b>
+        <input type="range" >
+    </p>
+
+    <p> <b> Calculation result: 42 </b></p>
+    <p><b> Today's date is: July 31, 2025 </b></p>
+    <p><b>Power of 2: 2 <sup>3</sup>= 8</b></p>
+    <p><b>  Chemical formula: H <sub>2</sub>O </b></p>
+    <p><b>Strikethrough: <s>This is outdated</s></b></p>
+    <p><b>@ 2025 Advanced HTML Demo. All rights reserved</b></p>
+
+  </body>
+</html>
